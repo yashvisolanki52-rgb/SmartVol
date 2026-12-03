@@ -1,0 +1,12 @@
+<!DOCTYPE html><html xmlns:th="http://www.thymeleaf.org"><body>
+<aside th:fragment="sidebar(active)" class="sidebar">
+ <div class="brand"><div class="brand-mark">SV</div><div><b>SmartVol</b><small>Volunteer Network</small></div></div>
+ <div class="nav-label">WORKSPACE</div>
+ <a th:href="@{/dashboard}" th:classappend="${active=='dashboard'}?' active'"><span>▦</span> Dashboard</a>
+ <a th:href="@{/volunteers}" th:classappend="${active=='volunteers'}?' active'"><span>♙</span> Volunteers</a>
+ <a th:href="@{/tasks}" th:classappend="${active=='tasks'}?' active'"><span>☷</span> Tasks</a>
+ <a th:href="@{/matching}" th:classappend="${active=='matching'}?' active'"><span>✧</span> Smart Matching</a>
+ <div class="sidebar-bottom"><div class="help-card"><b>Make an impact</b><p>Connect the right people to meaningful work.</p></div>
+ <form th:action="@{/logout}" method="post"><button class="logout">↪ &nbsp; Sign out</button></form></div>
+</aside>
+</body></html>

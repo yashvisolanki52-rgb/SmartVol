@@ -1,0 +1,8 @@
+<!DOCTYPE html><html xmlns:th="http://www.thymeleaf.org"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Join SmartVol</title><link rel="stylesheet" th:href="@{/css/style.css}"></head>
+<body class="auth-page"><div class="register-card"><a class="back-link" th:href="@{/login}">← Back to sign in</a><span class="eyebrow purple">JOIN THE COMMUNITY</span><h2>Create your volunteer profile</h2><p class="muted">Tell us a little about yourself so we can match you with meaningful tasks.</p><div class="error" th:if="${error}" th:text="${error}"></div>
+<form th:action="@{/register}" method="post" class="register-grid">
+<div><label>Full name</label><input name="name" placeholder="Your name" required></div><div><label>Email address</label><input type="email" name="email" placeholder="you@example.com" required></div>
+<div><label>Password</label><input type="password" name="password" minlength="8" placeholder="At least 8 characters" required></div><div><label>Location</label><input name="location" placeholder="City / area"></div>
+<div class="wide"><label>Skills</label><input name="skills" placeholder="Teaching, First Aid, Communication"></div><div class="wide"><label>Interests</label><input name="interests" placeholder="Education, Child Welfare, Food Distribution"></div>
+<div><label>Availability</label><input name="availability" placeholder="Weekdays, 5 PM - 8 PM"></div><div><label>Experience (years)</label><input type="number" name="experienceYears" min="0" value="0"></div>
+<div class="wide"><button class="primary full" type="submit">Create account <span>→</span></button></div></form><p class="tiny">Your password is stored as a secure BCrypt hash.</p></div></body></html>
